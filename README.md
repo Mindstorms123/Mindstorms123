@@ -9,11 +9,11 @@ I build apps and tools that solve real everyday problems – mostly for musician
 
 | Project | What it does | Stack | Archive |
 |---|---|---|---|
-| [**notencloud**](https://github.com/Mindstorms123/notencloud) | Sheet music app for wind orchestras and choirs with Nextcloud sync, automatic part matching and stylus notes – in daily use by a local orchestra | Flutter · Dart | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25490225.svg)](https://doi.org/10.5281/zenodo.25490225) |
-| [**Flatrate**](https://github.com/Mindstorms123/Flatrate) | App for Deutschlandticket users: real-time connections, connection rescue on delays, offline wallet tickets, Pixel Watch app | React · TypeScript · Capacitor | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25491361.svg)](https://doi.org/10.5281/zenodo.25491361) |
-| [**kladde**](https://github.com/Mindstorms123/kladde) | OneNote notebooks on Linux with full pen support, built on Microsoft Graph | Electron · JavaScript | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25489871.svg)](https://doi.org/10.5281/zenodo.25489871) |
-| [**MyFood**](https://github.com/Mindstorms123/MyFood) | Android app against food waste: scan groceries, see what's at home, get recipe ideas | Kotlin | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25491363.svg)](https://doi.org/10.5281/zenodo.25491363) |
-| [**MakroKeyboard**](https://github.com/Mindstorms123/MakroKeyboard) | Six-key ESP32-C3 macro pad with 3D-printed case | Arduino · Python | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25489525.svg)](https://doi.org/10.5281/zenodo.25489525) |
+| [**notencloud**](https://github.com/Mindstorms123/notencloud) | Sheet music app for wind orchestras and choirs with Nextcloud sync, automatic part matching and stylus notes – in daily use by a local orchestra | Flutter · Dart | [![DOI](https://img.shields.io/badge/DOI-Zenodo-1682D4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25490225) |
+| [**Flatrate**](https://github.com/Mindstorms123/Flatrate) | App for Deutschlandticket users: real-time connections, connection rescue on delays, offline wallet tickets, Pixel Watch app | React · TypeScript · Capacitor | [![DOI](https://img.shields.io/badge/DOI-Zenodo-1682D4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25491361) |
+| [**kladde**](https://github.com/Mindstorms123/kladde) | OneNote notebooks on Linux with full pen support, built on Microsoft Graph | Electron · JavaScript | [![DOI](https://img.shields.io/badge/DOI-Zenodo-1682D4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25489871) |
+| [**MyFood**](https://github.com/Mindstorms123/MyFood) | Android app against food waste: scan groceries, see what's at home, get recipe ideas | Kotlin | [![DOI](https://img.shields.io/badge/DOI-Zenodo-1682D4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25491363) |
+| [**MakroKeyboard**](https://github.com/Mindstorms123/MakroKeyboard) | Six-key ESP32-C3 macro pad with 3D-printed case | Arduino · Python | [![DOI](https://img.shields.io/badge/DOI-Zenodo-1682D4?logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25489525) |
 
 ## Tools I work with
 
